@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TE Shreyas | Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">TS</span>TE SHREYAS</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="resume.html">Resume (P.1)</a>
+        <a href="resume-page2.html">Resume (P.2)</a>
+        <a href="biodata.html">Bio-Data</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero-editorial">
+      <div class="portrait-frame">
+        <img src="PHOTO-2026-12-29-21-49-56.jpg" alt="TE Shreyas" class="portrait-img">
+      </div>
+      <div>
+        <span class="eyebrow">B.E. CSE · CMR Institute of Technology</span>
+        <h1>TE Shreyas</h1>
+        <p class="lead">
+          Computer Science and Engineering student and aspiring software developer building web-based
+          applications and AI-enabled solutions using React, FastAPI, Google Gemini AI, and relational databases.
+        </p>
+
+        <div class="stats-strip">
+          <div class="stat-box">
+            <div class="stat-value">7.5</div>
+            <div class="stat-label">CGPA (Expected Jul 2028)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Featured AI &amp; B2B Builds</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <a href="resume.html" class="btn btn-primary">Open Multi-Page Resume</a>
+          <a href="biodata.html" class="btn btn-ghost">Bio-Data</a>
+          <button type="button" class="btn btn-ghost copy-btn" data-copy="teshreyas.cse24@cmrit.ac.in">Copy College Email</button>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">01</span> Proficiency Snapshot</h2>
+        <span class="meta">Animated jQuery skill meters</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="skill-row">
+            <div class="skill-meta"><span>Python, FastAPI &amp; Gemini AI</span><span>88%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="88"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span>React.js, Vite, HTML &amp; CSS</span><span>86%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="86"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span>SQL, PostgreSQL, MySQL &amp; SQLite</span><span>84%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="84"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Quick Bio-Data</h3>
+          <p class="meta" style="margin-bottom:10px;">Bengaluru, India · +91 8147773849</p>
+          <p>Languages: English, Kannada, Hindi, Telugu (Fluent) · Secretary, Take A Bow Productions (CMRIT).</p>
+          <div class="btn-group">
+            <a href="https://github.com/002shreyas" target="_blank" class="btn btn-ghost">GitHub</a>
+            <a href="https://www.linkedin.com/in/shreyas-te-45117743a/" target="_blank" class="btn btn-ghost">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast"></div>
+  <footer><div class="container">TE Shreyas · Multi-Page Resume &amp; Bio-Data</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
