@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume (Page 1) | TE Shreyas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">TS</span>TE SHREYAS</a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="resume.html" class="active">Resume (P.1)</a>
+        <a href="resume-page2.html">Resume (P.2)</a>
+        <a href="biodata.html">Bio-Data</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero-editorial" style="padding:36px 0 28px; grid-template-columns:120px 1fr; gap:24px;">
+      <div class="portrait-frame" style="padding:4px; border-radius:16px;">
+        <img src="PHOTO-2026-12-29-21-49-56.jpg" alt="TE Shreyas" class="portrait-img" style="border-radius:12px;">
+      </div>
+      <div>
+        <span class="eyebrow">Resume · Page 1 of 2</span>
+        <h1 style="font-size:2rem;">TE Shreyas</h1>
+        <p class="meta">
+          Bengaluru, India · +91 8147773849 · shreyaste002@gmail.com · teshreyas.cse24@cmrit.ac.in
+        </p>
+        <div class="btn-group" style="margin-top:12px;">
+          <button onclick="window.print()" class="btn btn-primary" type="button">Print / Save PDF</button>
+          <a href="resume-page2.html" class="btn btn-ghost">Next: Page 2 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title"><span class="section-num">01</span> Professional Summary</h2>
+      <div class="card">
+        <p>
+          Computer Science and Engineering student at CMR Institute of Technology with hands-on
+          project experience building web-based applications and AI-enabled solutions. Familiar with
+          frontend and backend development, REST APIs, database management, and integrating
+          generative AI into practical use cases. Demonstrates communication, teamwork, leadership,
+          and problem-solving abilities through technical projects, theatre leadership, and
+          college-level event coordination.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title"><span class="section-num">02</span> Education</h2>
+      <table class="data-table">
+        <tr>
+          <th>B.E. — Computer Science &amp; Engineering</th>
+          <td>CMR Institute of Technology, Bengaluru · 2025–2028 · CGPA: 7.5 · Expected graduation: July 2028</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">03</span> Selected Projects (2026)</h2>
+        <div class="btn-group" style="margin-top:0;">
+          <button type="button" class="btn btn-ghost filter-chip active" data-filter="all">All</button>
+          <button type="button" class="btn btn-ghost filter-chip" data-filter="ai">AI / Security</button>
+          <button type="button" class="btn btn-ghost filter-chip" data-filter="fullstack">B2B Full-Stack</button>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="ai">
+        <div class="project-top">
+          <div>
+            <h3>Fraud Shield — AI-Powered Scam Detection &amp; Intervention</h3>
+            <p class="meta">React.js, Vite, Tailwind CSS, Python, FastAPI, Google Gemini AI</p>
+          </div>
+          <span class="toggle-sign">+</span>
+        </div>
+        <div class="project-body">
+          <ul>
+            <li>Built an AI-enabled fraud detection prototype to identify psychological manipulation patterns in scam-related messages and call transcripts.</li>
+            <li>Integrated Google Gemini AI with rule-based checks to assess indicators such as urgency, fear, authority, and financial pressure.</li>
+            <li>Implemented risk assessment with practical safety guidance before sharing money or sensitive information.</li>
+            <li>Designed multilingual intervention features, including pressure-break guidance, trusted-contact messages, and reporting recommendations.</li>
+            <li>Created an interactive Counter-Scam Simulator to demonstrate common social-engineering techniques and safer response strategies.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="fullstack">
+        <div class="project-top">
+          <div>
+            <h3>Kalleshwara Pharma Care — Pharmacy Distribution Management Platform</h3>
+            <p class="meta">React.js, Vite, Python, FastAPI, SQLite, PostgreSQL, Docker, Alembic</p>
+          </div>
+          <span class="toggle-sign">+</span>
+        </div>
+        <div class="project-body">
+          <ul>
+            <li>Designed and developed a B2B pharmacy distribution platform between a pharmaceutical agency and authorised medical stores.</li>
+            <li>Implemented role-based access for owners, staff, and registered medical stores to organise business operations and order handling.</li>
+            <li>Developed medicine inventory and order-management workflows for stock handling and retail pharmacy coordination.</li>
+            <li>Added medical-store licence document uploads to support verification of authorised business customers.</li>
+            <li>Built backend APIs and database workflows for business records, inventory information, and distribution operations.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager-bar">
+      <span class="meta">Resume Page 1 of 2</span>
+      <a href="resume-page2.html" class="btn btn-primary">Continue to Page 2 →</a>
+    </div>
+  </main>
+
+  <div class="toast"></div>
+  <footer><div class="container">TE Shreyas · Resume Page 1</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
